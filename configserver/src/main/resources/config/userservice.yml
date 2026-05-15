@@ -1,0 +1,18 @@
+server:
+  port: 9093
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/fitness-app
+    username: postgres
+    password: pass@123
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+
+eureka:
+  client:
+    serviceUrl:
+      defaultZone: http://localhost:9097/eureka/
